@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173730">
+  <meta name="description" content="The Scent Library by Ayus is my collection of 25 perfume bottles and samples, with scent notes, inspirations, and wear tips.">
+  <link rel="canonical" href="https://ayusdass.github.io/the-scent-library/">
+  <meta property="og:title" content="The Scent Library by Ayus">
+  <meta property="og:description" content="The Scent Library by Ayus is my collection of 25 perfume bottles and samples, with scent notes, inspirations, and wear tips.">
+  <meta property="og:image" content="https://ayusdass.github.io/the-scent-library/images/hero.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="An amber perfume bottle in drifting mist">
+  <meta property="og:url" content="https://ayusdass.github.io/the-scent-library/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Scent Library by Ayus">
+  <meta name="twitter:description" content="The Scent Library by Ayus is my collection of 25 perfume bottles and samples, with scent notes, inspirations, and wear tips.">
+  <meta name="twitter:image" content="https://ayusdass.github.io/the-scent-library/images/hero.jpg">
+  <meta name="twitter:image:alt" content="An amber perfume bottle in drifting mist">
+  <title>The Scent Library by Ayus</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">Skip to the collection</a>
+  <header class="site-header" id="top">
+    <div class="site-bar wrap">
+      <a class="brand" href="#top"><img class="brand-mark" src="images/collection-logo.png" width="36" height="36" alt=""> The Scent Library by Ayus</a>
+      <nav aria-label="Main navigation">
+        <a href="#collection">Perfumes</a>
+        <a href="#wear">When to wear</a>
+      </nav>
+      <button id="saved-toggle" class="saved-toggle" type="button" aria-pressed="false"><span class="heart-icon" aria-hidden="true">♡</span> <span>Saved</span><span id="saved-count" class="mini-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-mist" aria-hidden="true">
+        <span class="mist-veil"></span>
+        <span class="mist-ribbon mist-ribbon-back"></span>
+        <span class="mist-ribbon mist-ribbon-front"></span>
+      </div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow">25 fragrances</p>
+        <h1>The Scent Library <span>by Ayus</span></h1>
+        <p class="hero-copy">My bottles and samples, organized by scent family, notes, and when I’d wear them.</p>
+        <a class="hero-cta" href="#collection">Explore the collection</a>
+      </div>
+      <button class="mist-toggle" id="mist-toggle" type="button" hidden>Pause mist</button>
+    </section>
+
+    <section id="collection" class="wrap library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="library-title">Browse perfumes</h2>
+          <p>Find a scent by family or search for a note you love.</p>
+        </div>
+        <label class="search">
+          <span class="magnifier" aria-hidden="true"></span>
+          <span class="sr-only">Search perfume, brand, or note</span>
+          <input id="search" type="search" placeholder="Search perfume, brand, or note" autocomplete="off">
+        </label>
+      </div>
+      <div id="families" class="families" aria-label="Filter by scent family"></div>
+      <div class="filter-bar">
+        <p id="result-count" aria-live="polite">25 entries</p>
+        <div class="selects">
+          <label><span class="sr-only">Occasion</span><select id="occasion">
+            <option value="">Any occasion</option>
+            <option value="everyday">Everyday</option>
+            <option value="college">College or office</option>
+            <option value="gym">Gym</option>
+            <option value="dinner">Dinner or date</option>
+            <option value="night">Party or festive evening</option>
+            <option value="cinema">Cinema or close seating</option>
+          </select></label>
+          <label><span class="sr-only">Season</span><select id="season">
+            <option value="">Any season</option>
+            <option value="hot">Hot or humid</option>
+            <option value="mild">Mild weather</option>
+            <option value="cool">Cool or winter</option>
+          </select></label>
+          <label><span class="sr-only">Time of day</span><select id="time">
+            <option value="">Any time</option>
+            <option value="day">Daytime</option>
+            <option value="evening">Evening or night</option>
+          </select></label>
+          <label><span class="sr-only">Sort</span><select id="sort">
+            <option value="family">By scent family</option>
+            <option value="az">Name A–Z</option>
+            <option value="za">Name Z–A</option>
+          </select></label>
+        </div>
+      </div>
+      <div id="results">
+        <!-- Collection cards start -->
+        <section class="group" data-group="fresh" aria-labelledby="family-fresh">
+          <div class="group-header">
+            <span class="family-dot" aria-hidden="true"></span><h3 id="family-fresh">Fresh &amp; aquatic</h3>
+          </div>
+          <div class="card-grid" data-family-grid="fresh">
+          <article class="card" data-id="4" data-group="fresh">
+            <button type="button" class="product-view" data-detail="4" aria-label="Open Edge from its photo">
+              <img class="product-image" data-reveal-photo="4" src="images/edge.webp" alt="Wild Stone Edge product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="4" aria-pressed="false" aria-label="Save Edge">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Wild Stone</p>
+              <h3>Edge</h3>
+              <p class="card-family">Fresh fruity aquatic woods</p>
+              <p class="sr-only">Bright citrus and cool aquatic sweetness over a soft woody base. Some wearers describe a bubblegum effect.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Lemon" aria-label="Find other fragrances with Lemon">Lemon</button></li>
+              <li><button type="button" data-note="Marine accord" aria-label="Find other fragrances with Marine accord">Marine accord</button></li>
+              <li><button type="button" data-note="Tonka" aria-label="Find other fragrances with Tonka">Tonka</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · outdoors</span><button type="button" data-detail="4" aria-label="View profile for Edge">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="7" data-group="fresh">
+            <button type="button" class="product-view" data-detail="7" aria-label="Open Sovaze from its photo">
+              <img class="product-image" data-reveal-photo="7" src="images/sovaze.webp" alt="Olga Sovaze product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="7" aria-pressed="false" aria-label="Save Sovaze">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Olga</p>
+              <h3>Sovaze</h3>
+              <p class="card-family">Citrus amberwood aromatic</p>
+              <p class="sr-only">Juicy citrus, clean amberwood and a bright aromatic feel. Olga explicitly names Dior Sauvage as the inspiration without specifying an edition.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Bergamot" aria-label="Find other fragrances with Bergamot">Bergamot</button></li>
+              <li><button type="button" data-note="Amberwood" aria-label="Find other fragrances with Amberwood">Amberwood</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · everyday</span><button type="button" data-detail="7" aria-label="View profile for Sovaze">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="10" data-group="fresh">
+            <button type="button" class="product-view" data-detail="10" aria-label="Open Bang Bang 2.0 from its photo">
+              <img class="product-image" data-reveal-photo="10" src="images/bang-bang.webp" alt="Olga Bang Bang 2.0 product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="10" aria-pressed="false" aria-label="Save Bang Bang 2.0">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Olga</p>
+              <h3>Bang Bang 2.0</h3>
+              <p class="card-family">Citrus tea aromatic • provisional</p>
+              <p class="sr-only">The brand’s Bang Bang page suggests sparkling citrus, ginger and soapy black tea. An identical formula and an exact 2.0 pyramid remain unverified.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Citrus" aria-label="Find other fragrances with Citrus">Citrus</button></li>
+              <li><button type="button" data-note="Ginger" aria-label="Find other fragrances with Ginger">Ginger</button></li>
+              <li><button type="button" data-note="Black tea" aria-label="Find other fragrances with Black tea">Black tea</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · casual</span><button type="button" data-detail="10" aria-label="View profile for Bang Bang 2.0">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="11" data-group="fresh">
+            <button type="button" class="product-view" data-detail="11" aria-label="Open Little Beach from its photo">
+              <img class="product-image" data-reveal-photo="11" src="images/little-beach.webp" alt="Bombay Shaving Company Little Beach product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="11" aria-pressed="false" aria-label="Save Little Beach">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Bombay Shaving Company</p>
+              <h3>Little Beach</h3>
+              <p class="card-family">Citrus marine woods</p>
+              <p class="sr-only">Juicy citrus moves into a salty marine heart with clean, dry cedar underneath. The brand’s description supplies the stage order.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Mandarin" aria-label="Find other fragrances with Mandarin">Mandarin</button></li>
+              <li><button type="button" data-note="Marine accord" aria-label="Find other fragrances with Marine accord">Marine accord</button></li>
+              <li><button type="button" data-note="Cedarwood" aria-label="Find other fragrances with Cedarwood">Cedarwood</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · warm weather</span><button type="button" data-detail="11" aria-label="View profile for Little Beach">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="12" data-group="fresh">
+            <button type="button" class="product-view" data-detail="12" aria-label="Open Godfather from its photo">
+              <img class="product-image" data-reveal-photo="12" src="images/godfather.webp" alt="Beardo Godfather product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="12" aria-pressed="false" aria-label="Save Godfather">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Beardo</p>
+              <h3>Godfather</h3>
+              <p class="card-family">Aromatic citrus woody musk</p>
+              <p class="sr-only">Cool mint and sharp lemon open into aromatic geranium and a dry, clean vetiver-musk finish.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Mint" aria-label="Find other fragrances with Mint">Mint</button></li>
+              <li><button type="button" data-note="Geranium" aria-label="Find other fragrances with Geranium">Geranium</button></li>
+              <li><button type="button" data-note="Vetiver" aria-label="Find other fragrances with Vetiver">Vetiver</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · smart casual</span><button type="button" data-detail="12" aria-label="View profile for Godfather">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="19" data-group="fresh">
+            <button type="button" class="product-view" data-detail="19" aria-label="Open Player (5 ml vial) from its photo">
+              <img class="product-image" data-reveal-photo="19" src="images/daddy-player-vial.webp" alt="DADDY Player (5 ml vial) product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="19" aria-pressed="false" aria-label="Save Player (5 ml vial)">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">DADDY · 5 ml vial</p>
+              <h3>Player</h3>
+              <p class="card-family">Citrus aromatic musk</p>
+              <p class="sr-only">DADDY describes the full-size Player as opening with lime and neroli, with an anise-floral heart and a clean vetiver and white-musk dry-down.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Lime" aria-label="Find other fragrances with Lime">Lime</button></li>
+              <li><button type="button" data-note="Neroli" aria-label="Find other fragrances with Neroli">Neroli</button></li>
+              <li><button type="button" data-note="White musk" aria-label="Find other fragrances with White musk">White musk</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · everyday</span><button type="button" data-detail="19" aria-label="View profile for Player (5 ml vial)">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="22" data-group="fresh">
+            <button type="button" class="product-view" data-detail="22" aria-label="Open Player Reborn (5 ml vial) from its photo">
+              <img class="product-image" data-reveal-photo="22" src="images/daddy-player-reborn-vial.webp" alt="DADDY Player Reborn (5 ml vial) product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="22" aria-pressed="false" aria-label="Save Player Reborn (5 ml vial)">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">DADDY · 5 ml vial</p>
+              <h3>Player Reborn</h3>
+              <p class="card-family">Fruity marine aromatic</p>
+              <p class="sr-only">DADDY describes the full bottle as salty citrus and blackcurrant, followed by green tea and violet leaf over a soft musky amber base.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Blackcurrant" aria-label="Find other fragrances with Blackcurrant">Blackcurrant</button></li>
+              <li><button type="button" data-note="Sea salt" aria-label="Find other fragrances with Sea salt">Sea salt</button></li>
+              <li><button type="button" data-note="Green tea" aria-label="Find other fragrances with Green tea">Green tea</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · warm weather</span><button type="button" data-detail="22" aria-label="View profile for Player Reborn (5 ml vial)">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="25" data-group="fresh">
+            <button type="button" class="product-view" data-detail="25" aria-label="Open Escape from its photo">
+              <img class="product-image" data-reveal-photo="25" src="images/fikn-escape.jpg" alt="FIKN Escape product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="25" aria-pressed="false" aria-label="Save Escape">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">FIKN</p>
+              <h3>Escape</h3>
+              <p class="card-family">Fresh green aquatic woods</p>
+              <p class="sr-only">Cool mint and juniper bring a clean green lift. Galbanum adds a leafy edge, with soft florals, a hint of cumin and a smooth sandalwood-musk finish.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Juniper berry" aria-label="Find other fragrances with Juniper berry">Juniper berry</button></li>
+              <li><button type="button" data-note="Mint" aria-label="Find other fragrances with Mint">Mint</button></li>
+              <li><button type="button" data-note="Sandalwood" aria-label="Find other fragrances with Sandalwood">Sandalwood</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · warm weather</span><button type="button" data-detail="25" aria-label="View profile for Escape">View profile</button></div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="group" data-group="gourmand" aria-labelledby="family-gourmand">
+          <div class="group-header">
+            <span class="family-dot" aria-hidden="true"></span><h3 id="family-gourmand">Sweet &amp; gourmand</h3>
+          </div>
+          <div class="card-grid" data-family-grid="gourmand">
+          <article class="card" data-id="3" data-group="gourmand">
+            <button type="button" class="product-view" data-detail="3" aria-label="Open Love Drunk from its photo">
+              <img class="product-image" data-reveal-photo="3" src="images/love-drunk.webp" alt="Bla Bli Blu Love Drunk product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="3" aria-pressed="false" aria-label="Save Love Drunk">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Bla Bli Blu</p>
+              <h3>Love Drunk</h3>
+              <p class="card-family">Spiced amber gourmand</p>
+              <p class="sr-only">Spiced dates and candied nuts over a creamy floral layer, with a warm vanilla-resin finish.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Dates" aria-label="Find other fragrances with Dates">Dates</button></li>
+              <li><button type="button" data-note="Praline" aria-label="Find other fragrances with Praline">Praline</button></li>
+              <li><button type="button" data-note="Vanilla" aria-label="Find other fragrances with Vanilla">Vanilla</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · date night</span><button type="button" data-detail="3" aria-label="View profile for Love Drunk">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="8" data-group="gourmand">
+            <button type="button" class="product-view" data-detail="8" aria-label="Open 24/7 – All Day Players from its photo">
+              <img class="product-image" data-reveal-photo="8" src="images/all-day-players.webp" alt="Olga 24/7 – All Day Players product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="8" aria-pressed="false" aria-label="Save 24/7 – All Day Players">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Olga</p>
+              <h3>24/7 – All Day Players</h3>
+              <p class="card-family">Caramel vanilla gourmand</p>
+              <p class="sr-only">Burnt-sugar caramel and creamy vanilla over vetiver. The brand describes the accords, while FragsIndia supplies their staging.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Caramel" aria-label="Find other fragrances with Caramel">Caramel</button></li>
+              <li><button type="button" data-note="Vanilla" aria-label="Find other fragrances with Vanilla">Vanilla</button></li>
+              <li><button type="button" data-note="Vetiver" aria-label="Find other fragrances with Vetiver">Vetiver</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · movie</span><button type="button" data-detail="8" aria-label="View profile for 24/7 – All Day Players">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="15" data-group="gourmand">
+            <button type="button" class="product-view" data-detail="15" aria-label="Open Oud on the Rocks from its photo">
+              <img class="product-image" data-reveal-photo="15" src="images/oud-on-the-rocks.webp" alt="Ajmal Oud on the Rocks product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="15" aria-pressed="false" aria-label="Save Oud on the Rocks">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Ajmal</p>
+              <h3>Oud on the Rocks</h3>
+              <p class="card-family">Amber woody gourmand</p>
+              <p class="sr-only">Coffee and aromatic citrus lead to tonka and soft woods. Ajmal’s prose also describes a liquor accord. Oud does not appear in its published note table.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Coffee" aria-label="Find other fragrances with Coffee">Coffee</button></li>
+              <li><button type="button" data-note="Tonka" aria-label="Find other fragrances with Tonka">Tonka</button></li>
+              <li><button type="button" data-note="Sandalwood" aria-label="Find other fragrances with Sandalwood">Sandalwood</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · dinner</span><button type="button" data-detail="15" aria-label="View profile for Oud on the Rocks">View profile</button></div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="group" data-group="woody" aria-labelledby="family-woody">
+          <div class="group-header">
+            <span class="family-dot" aria-hidden="true"></span><h3 id="family-woody">Woody &amp; smoky</h3>
+          </div>
+          <div class="card-grid" data-family-grid="woody">
+          <article class="card" data-id="1" data-group="woody">
+            <button type="button" class="product-view" data-detail="1" aria-label="Open Old Money from its photo">
+              <img class="product-image" data-reveal-photo="1" src="images/old-money.webp" alt="Bla Bli Blu Old Money product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="1" aria-pressed="false" aria-label="Save Old Money">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Bla Bli Blu</p>
+              <h3>Old Money</h3>
+              <p class="card-family">Fruity woody floral</p>
+              <p class="sr-only">Crisp apple and herbal davana open into dry rose and cedar. Tonka and vanilla soften the patchouli finish.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Apple" aria-label="Find other fragrances with Apple">Apple</button></li>
+              <li><button type="button" data-note="Cedar" aria-label="Find other fragrances with Cedar">Cedar</button></li>
+              <li><button type="button" data-note="Tonka" aria-label="Find other fragrances with Tonka">Tonka</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · smart casual</span><button type="button" data-detail="1" aria-label="View profile for Old Money">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="6" data-group="woody">
+            <button type="button" class="product-view" data-detail="6" aria-label="Open Predator Klub De Noir Extreme Man from its photo">
+              <img class="product-image" data-reveal-photo="6" src="images/predator.webp" alt="DADDY / Predator Predator Klub De Noir Extreme Man product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="6" aria-pressed="false" aria-label="Save Predator Klub De Noir Extreme Man">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">DADDY / Predator</p>
+              <h3>Predator Klub De Noir Extreme Man</h3>
+              <p class="card-family">Fruity smoky woods</p>
+              <p class="sr-only">Sharp fruit and a floral middle lead to a smoky, earthy dry-down. Predator supplies the pyramid. DADDY emphasizes citrus and gives cedar and patchouli in its separate description.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Pineapple" aria-label="Find other fragrances with Pineapple">Pineapple</button></li>
+              <li><button type="button" data-note="Blackcurrant" aria-label="Find other fragrances with Blackcurrant">Blackcurrant</button></li>
+              <li><button type="button" data-note="Birch" aria-label="Find other fragrances with Birch">Birch</button></li>
+              </ul>
+              <div class="card-footer"><span>Night · parties</span><button type="button" data-detail="6" aria-label="View profile for Predator Klub De Noir Extreme Man">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="16" data-group="woody">
+            <button type="button" class="product-view" data-detail="16" aria-label="Open Oud Nirvana from its photo">
+              <img class="product-image" data-reveal-photo="16" src="images/oud-nirvana.webp" alt="Ajmal Oud Nirvana product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="16" aria-pressed="false" aria-label="Save Oud Nirvana">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Ajmal</p>
+              <h3>Oud Nirvana</h3>
+              <p class="card-family">Amber woody leather incense</p>
+              <p class="sr-only">Saffron and incense give way to dry leather, earthy cypriol and resinous amber. Ajmal mentions oud in its prose, while the note table lists the accords above.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Saffron" aria-label="Find other fragrances with Saffron">Saffron</button></li>
+              <li><button type="button" data-note="Incense" aria-label="Find other fragrances with Incense">Incense</button></li>
+              <li><button type="button" data-note="Leather" aria-label="Find other fragrances with Leather">Leather</button></li>
+              </ul>
+              <div class="card-footer"><span>Night · formal</span><button type="button" data-detail="16" aria-label="View profile for Oud Nirvana">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="21" data-group="woody">
+            <button type="button" class="product-view" data-detail="21" aria-label="Open Original (5 ml vial) from its photo">
+              <img class="product-image" data-reveal-photo="21" src="images/daddy-original-vial.webp" alt="DADDY Original (5 ml vial) product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="21" aria-pressed="false" aria-label="Save Original (5 ml vial)">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">DADDY · 5 ml vial</p>
+              <h3>Original</h3>
+              <p class="card-family">Fruity floral woods</p>
+              <p class="sr-only">The brand’s full-size description opens with apple and rose, then moves into cedar and osmanthus before warming into vanilla, tonka and patchouli.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Apple" aria-label="Find other fragrances with Apple">Apple</button></li>
+              <li><button type="button" data-note="Davana" aria-label="Find other fragrances with Davana">Davana</button></li>
+              <li><button type="button" data-note="Cedar" aria-label="Find other fragrances with Cedar">Cedar</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · smart casual</span><button type="button" data-detail="21" aria-label="View profile for Original (5 ml vial)">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="24" data-group="woody">
+            <button type="button" class="product-view" data-detail="24" aria-label="Open Thrill from its photo">
+              <img class="product-image" data-reveal-photo="24" src="images/fikn-thrill.jpg" alt="FIKN Thrill product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="24" aria-pressed="false" aria-label="Save Thrill">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">FIKN</p>
+              <h3>Thrill</h3>
+              <p class="card-family">Fruity aromatic leather woods</p>
+              <p class="sr-only">Crisp apple and orange meet bitter-green mugwort. Geranium carries the aromatic middle into dry cedar, earthy patchouli and dark leather.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Apple" aria-label="Find other fragrances with Apple">Apple</button></li>
+              <li><button type="button" data-note="Mugwort" aria-label="Find other fragrances with Mugwort">Mugwort</button></li>
+              <li><button type="button" data-note="Leather" aria-label="Find other fragrances with Leather">Leather</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · outings</span><button type="button" data-detail="24" aria-label="View profile for Thrill">View profile</button></div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="group" data-group="spicy" aria-labelledby="family-spicy">
+          <div class="group-header">
+            <span class="family-dot" aria-hidden="true"></span><h3 id="family-spicy">Aromatic &amp; spicy</h3>
+          </div>
+          <div class="card-grid" data-family-grid="spicy">
+          <article class="card" data-id="2" data-group="spicy">
+            <button type="button" class="product-view" data-detail="2" aria-label="Open My Wingman from its photo">
+              <img class="product-image" data-reveal-photo="2" src="images/my-wingman.webp" alt="Bla Bli Blu My Wingman product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="2" aria-pressed="false" aria-label="Save My Wingman">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Bla Bli Blu</p>
+              <h3>My Wingman</h3>
+              <p class="card-family">Warm spicy tobacco woods</p>
+              <p class="sr-only">Dry spice up front, smoky tobacco in the middle, then cedar, earthy patchouli and a touch of vanilla. The brand’s prose also mentions amber and bourbon vanilla.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Cardamom" aria-label="Find other fragrances with Cardamom">Cardamom</button></li>
+              <li><button type="button" data-note="Tobacco" aria-label="Find other fragrances with Tobacco">Tobacco</button></li>
+              <li><button type="button" data-note="Cedar" aria-label="Find other fragrances with Cedar">Cedar</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · dry spice</span><button type="button" data-detail="2" aria-label="View profile for My Wingman">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="5" data-group="spicy">
+            <button type="button" class="product-view" data-detail="5" aria-label="Open Casanova from its photo">
+              <img class="product-image" data-reveal-photo="5" src="images/casanova.webp" alt="DADDY Casanova product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="5" aria-pressed="false" aria-label="Save Casanova">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">DADDY</p>
+              <h3>Casanova</h3>
+              <p class="card-family">Sweet aromatic tobacco amber</p>
+              <p class="sr-only">An aromatic lift gives way to honeyed tobacco and vanilla. Brand pages also list lavender, mint, patchouli, agarwood, cucumber and aloe, without placing each in the pyramid.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Honey" aria-label="Find other fragrances with Honey">Honey</button></li>
+              <li><button type="button" data-note="Tobacco" aria-label="Find other fragrances with Tobacco">Tobacco</button></li>
+              <li><button type="button" data-note="Vanilla" aria-label="Find other fragrances with Vanilla">Vanilla</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · dinner</span><button type="button" data-detail="5" aria-label="View profile for Casanova">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="9" data-group="spicy">
+            <button type="button" class="product-view" data-detail="9" aria-label="Open Pablo from its photo">
+              <img class="product-image" data-reveal-photo="9" src="images/pablo.webp" alt="Olga Pablo product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="9" aria-pressed="false" aria-label="Save Pablo">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Olga</p>
+              <h3>Pablo</h3>
+              <p class="card-family">Honey vanilla aromatic tobacco</p>
+              <p class="sr-only">Olga lists vanilla and honey without stage assignments. One wearer describes a fresh lavender opening and a warmer, spiced tobacco finish.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Honey" aria-label="Find other fragrances with Honey">Honey</button></li>
+              <li><button type="button" data-note="Lavender" aria-label="Find other fragrances with Lavender">Lavender impression</button></li>
+              <li><button type="button" data-note="Tobacco" aria-label="Find other fragrances with Tobacco">Tobacco impression</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · dinner</span><button type="button" data-detail="9" aria-label="View profile for Pablo">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="18" data-group="spicy">
+            <button type="button" class="product-view" data-detail="18" aria-label="Open Casanova (5 ml vial) from its photo">
+              <img class="product-image" data-reveal-photo="18" src="images/daddy-casanova-vial.webp" alt="DADDY Casanova (5 ml vial) product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="18" aria-pressed="false" aria-label="Save Casanova (5 ml vial)">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">DADDY · 5 ml vial</p>
+              <h3>Casanova</h3>
+              <p class="card-family">Sweet aromatic tobacco amber</p>
+              <p class="sr-only">The full bottle is warm and sweet, with honey, tobacco and vanilla alongside a fresher lavender and mint impression. DADDY provides the accords above without assigning each named note to a stage.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Honey" aria-label="Find other fragrances with Honey">Honey</button></li>
+              <li><button type="button" data-note="Tobacco" aria-label="Find other fragrances with Tobacco">Tobacco</button></li>
+              <li><button type="button" data-note="Vanilla" aria-label="Find other fragrances with Vanilla">Vanilla</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · dinner</span><button type="button" data-detail="18" aria-label="View profile for Casanova (5 ml vial)">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="20" data-group="spicy">
+            <button type="button" class="product-view" data-detail="20" aria-label="Open Red Flag (5 ml vial) from its photo">
+              <img class="product-image" data-reveal-photo="20" src="images/daddy-red-flag-vial.webp" alt="DADDY Red Flag (5 ml vial) product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="20" aria-pressed="false" aria-label="Save Red Flag (5 ml vial)">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">DADDY · 5 ml vial</p>
+              <h3>Red Flag</h3>
+              <p class="card-family">Spiced floral amber woods</p>
+              <p class="sr-only">The full-size description moves from floral spice to sweet amber and woods. DADDY also lists saffron, jasmine, clove and eucalyptus oil without assigning those individual notes to stages.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Saffron" aria-label="Find other fragrances with Saffron">Saffron</button></li>
+              <li><button type="button" data-note="Jasmine" aria-label="Find other fragrances with Jasmine">Jasmine</button></li>
+              <li><button type="button" data-note="Amber" aria-label="Find other fragrances with Amber">Amber</button></li>
+              </ul>
+              <div class="card-footer"><span>Night · outings</span><button type="button" data-detail="20" aria-label="View profile for Red Flag (5 ml vial)">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="23" data-group="spicy">
+            <button type="button" class="product-view" data-detail="23" aria-label="Open Fame from its photo">
+              <img class="product-image" data-reveal-photo="23" src="images/fikn-fame.jpg" alt="FIKN Fame product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="23" aria-pressed="false" aria-label="Save Fame">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">FIKN</p>
+              <h3>Fame</h3>
+              <p class="card-family">Warm spicy woody amber</p>
+              <p class="sr-only">Cardamom and citrus lift a hot cinnamon-and-pepper heart. Smoky incense and woods settle into soft vanilla. FIKN calls it Oud Supreme, and the published pyramid leaves oud unlisted.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Cardamom" aria-label="Find other fragrances with Cardamom">Cardamom</button></li>
+              <li><button type="button" data-note="Cinnamon" aria-label="Find other fragrances with Cinnamon">Cinnamon</button></li>
+              <li><button type="button" data-note="Vanilla" aria-label="Find other fragrances with Vanilla">Vanilla</button></li>
+              </ul>
+              <div class="card-footer"><span>Evening · cool weather</span><button type="button" data-detail="23" aria-label="View profile for Fame">View profile</button></div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="group" data-group="boozy" aria-labelledby="family-boozy">
+          <div class="group-header">
+            <span class="family-dot" aria-hidden="true"></span><h3 id="family-boozy">Boozy &amp; amber</h3>
+          </div>
+          <div class="card-grid" data-family-grid="boozy">
+          <article class="card" data-id="13" data-group="boozy">
+            <button type="button" class="product-view" data-detail="13" aria-label="Open Whisky Smoke from its photo">
+              <img class="product-image" data-reveal-photo="13" src="images/whisky-smoke.webp" alt="Beardo Whisky Smoke product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="13" aria-pressed="false" aria-label="Save Whisky Smoke">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Beardo</p>
+              <h3>Whisky Smoke</h3>
+              <p class="card-family">Boozy spicy leather woods</p>
+              <p class="sr-only">Boozy whisky and smoky tobacco settle into sweet spice and darker woods. Beardo also lists black pepper among its prominent notes.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Whisky" aria-label="Find other fragrances with Whisky">Whisky</button></li>
+              <li><button type="button" data-note="Cinnamon" aria-label="Find other fragrances with Cinnamon">Cinnamon</button></li>
+              <li><button type="button" data-note="Leather" aria-label="Find other fragrances with Leather">Leather</button></li>
+              </ul>
+              <div class="card-footer"><span>Night · celebrations</span><button type="button" data-detail="13" aria-label="View profile for Whisky Smoke">View profile</button></div>
+            </div>
+          </article>
+          <article class="card" data-id="14" data-group="boozy">
+            <button type="button" class="product-view" data-detail="14" aria-label="Open Brazilian Maracujá Cognac from its photo">
+              <img class="product-image" data-reveal-photo="14" src="images/maracuja-cognac.webp" alt="Engage / ITC Brazilian Maracujá Cognac product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="14" aria-pressed="false" aria-label="Save Brazilian Maracujá Cognac">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Engage / ITC</p>
+              <h3>Brazilian Maracujá Cognac</h3>
+              <p class="card-family">Fruity boozy amber leather</p>
+              <p class="sr-only">Juicy tart passionfruit mellows into cognac-like warmth, smooth amber and leather. ITC identifies those accords without a full staged pyramid.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Passionfruit" aria-label="Find other fragrances with Passionfruit">Passionfruit</button></li>
+              <li><button type="button" data-note="Cognac" aria-label="Find other fragrances with Cognac">Cognac</button></li>
+              <li><button type="button" data-note="Amber" aria-label="Find other fragrances with Amber">Amber</button></li>
+              </ul>
+              <div class="card-footer"><span>Late afternoon · evening</span><button type="button" data-detail="14" aria-label="View profile for Brazilian Maracujá Cognac">View profile</button></div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="group" data-group="floral" aria-labelledby="family-floral">
+          <div class="group-header">
+            <span class="family-dot" aria-hidden="true"></span><h3 id="family-floral">Floral &amp; musky</h3>
+          </div>
+          <div class="card-grid" data-family-grid="floral">
+          <article class="card" data-id="17" data-group="floral">
+            <button type="button" class="product-view" data-detail="17" aria-label="Open White Oud from its photo">
+              <img class="product-image" data-reveal-photo="17" src="images/white-oud.webp" alt="Ajmal White Oud product photo" width="520" height="520" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="favorite" data-favorite="17" aria-pressed="false" aria-label="Save White Oud">
+              <span class="heart-outline" aria-hidden="true">♡</span><span class="heart-filled" aria-hidden="true">♥</span>
+            </button>
+            <div class="card-body">
+              <p class="card-brand">Ajmal</p>
+              <h3>White Oud</h3>
+              <p class="card-family">Floral woody musk</p>
+              <p class="sr-only">Bright fruit and florals lead into clean woods and a soft musk-amber dry-down. Ajmal calls it floral musky and names no distinct oud note in the stage description.</p>
+              <ul class="note-list" aria-label="Key notes">
+              <li><button type="button" data-note="Rose" aria-label="Find other fragrances with Rose">Rose</button></li>
+              <li><button type="button" data-note="Jasmine" aria-label="Find other fragrances with Jasmine">Jasmine</button></li>
+              <li><button type="button" data-note="Musk" aria-label="Find other fragrances with Musk">Musk</button></li>
+              </ul>
+              <div class="card-footer"><span>Daytime · close quarters</span><button type="button" data-detail="17" aria-label="View profile for White Oud">View profile</button></div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <!-- Collection cards end -->
+        <div id="sorted-cards" class="card-grid group" hidden></div>
+        <div id="empty-results" class="empty" hidden>
+          <h3>No matching fragrances</h3>
+          <p>Try a shorter search or clear your filters.</p>
+          <button type="button" data-reset>Show all fragrances</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wear-section" id="wear" aria-labelledby="wear-title">
+      <div class="wrap">
+        <h2 id="wear-title">When to wear</h2>
+        <p class="section-intro">A few starting points for the weather, the occasion, and how close you’ll be to other people.</p>
+        <div class="wear-grid">
+          <article><h3>Hot, humid days</h3><p>Little Beach for salty citrus. Sovaze if you want a brighter, more aromatic scent.</p><button type="button" data-pick-season="hot">Show warm-weather scents</button></article>
+          <article><h3>College or office</h3><p>One spray of Godfather or Old Money keeps things comfortable in a shared room.</p><button type="button" data-pick-occasion="college">Show daytime scents</button></article>
+          <article><h3>Dinner and dates</h3><p>Casanova for honeyed tobacco or Love Drunk for spiced dates. Start with one or two sprays.</p><button type="button" data-pick-occasion="dinner">Show dinner scents</button></article>
+          <article><h3>Winter evenings</h3><p>My Wingman is dry and spicy. Whisky Smoke adds boozy warmth, and Oud Nirvana brings incense and leather.</p><button type="button" data-pick-season="cool">Show cool-weather scents</button></article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>The Scent Library by Ayus</span>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/ayusdass/" target="_blank" rel="noopener noreferrer">@ayusdass</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="details" aria-labelledby="detail-title">
+    <div class="detail-shell">
+      <form method="dialog" class="close-row"><button type="submit" aria-label="Close fragrance profile">×</button></form>
+      <div id="detail-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>
