@@ -13,8 +13,8 @@ The social preview is configured for `https://ayusdass.github.io/the-scent-libra
 ## Add a perfume
 
 1. Put its photo in `images/`. Use a lowercase, hyphenated name such as `my-new-perfume.webp`.
-2. In `js/script.js`, copy a record in `FRAGRANCES`. Give it an unused numeric ID, fill in the notes, filters, wear guidance and links, and set its `group` using an existing record as a guide. Keep existing IDs so saved hearts still identify the same perfumes. If needed, add a photo credit under the same ID in `PRODUCT_PHOTOS`.
-3. In `index.html`, copy an `article.card` into the matching scent family's `card-grid`. Set `data-id`, `data-detail`, `data-favorite` and `data-reveal-photo` to the new ID. Update the image path, alt text, brand, name, scent description, note tags, wear label and button labels.
-4. Update the totals in the hero, results line and page descriptions. Open the page and check that the new card appears in search and opens its profile.
+2. In `js/script.js`, copy a record in `FRAGRANCES`. Give it an unused numeric ID, set `image` to the photo path, fill in the notes, filters, wear guidance and links, and set its `group` using an existing record as a guide. Keep existing IDs so saved hearts still identify the same perfumes. If needed, add a photo credit under the same ID in `PRODUCT_PHOTOS`.
+3. The page builds the card, the hero total and the results count from `FRAGRANCES`. Only the page descriptions in `index.html` (`description`, `og:description` and `twitter:description`) need the new total typed in by hand, because link previews read them without running the script.
+4. Open the page and check that the new card appears in its scent family, in search, and opens its profile.
 
 For a local preview, open `index.html` or run `python3 -m http.server 8000` in this folder and visit `http://localhost:8000/`.

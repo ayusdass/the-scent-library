@@ -4,6 +4,7 @@
 const FRAGRANCES = [
   {
     "id": 1,
+    "image": "images/old-money.webp",
     "brand": "Bla Bli Blu",
     "name": "Old Money",
     "family": "Fruity woody floral",
@@ -85,6 +86,7 @@ const FRAGRANCES = [
   },
   {
     "id": 2,
+    "image": "images/my-wingman.webp",
     "brand": "Bla Bli Blu",
     "name": "My Wingman",
     "family": "Warm spicy tobacco woods",
@@ -155,6 +157,7 @@ const FRAGRANCES = [
   },
   {
     "id": 3,
+    "image": "images/love-drunk.webp",
     "brand": "Bla Bli Blu",
     "name": "Love Drunk",
     "family": "Spiced amber gourmand",
@@ -235,6 +238,7 @@ const FRAGRANCES = [
   },
   {
     "id": 4,
+    "image": "images/edge.webp",
     "brand": "Wild Stone",
     "name": "Edge",
     "family": "Fresh fruity aquatic woods",
@@ -318,6 +322,7 @@ const FRAGRANCES = [
   },
   {
     "id": 5,
+    "image": "images/casanova.webp",
     "brand": "DADDY",
     "name": "Casanova",
     "family": "Sweet aromatic tobacco amber",
@@ -394,6 +399,7 @@ const FRAGRANCES = [
   },
   {
     "id": 6,
+    "image": "images/predator.webp",
     "brand": "DADDY / Predator",
     "name": "Predator Klub De Noir Extreme Man",
     "family": "Fruity smoky woods",
@@ -478,6 +484,7 @@ const FRAGRANCES = [
   },
   {
     "id": 7,
+    "image": "images/sovaze.webp",
     "brand": "Olga",
     "name": "Sovaze",
     "family": "Citrus amberwood aromatic",
@@ -555,6 +562,7 @@ const FRAGRANCES = [
   },
   {
     "id": 8,
+    "image": "images/all-day-players.webp",
     "brand": "Olga",
     "name": "24/7 – All Day Players",
     "family": "Caramel vanilla gourmand",
@@ -636,6 +644,7 @@ const FRAGRANCES = [
   },
   {
     "id": 9,
+    "image": "images/pablo.webp",
     "brand": "Olga",
     "name": "Pablo",
     "family": "Honey vanilla aromatic tobacco",
@@ -711,6 +720,7 @@ const FRAGRANCES = [
   },
   {
     "id": 10,
+    "image": "images/bang-bang.webp",
     "brand": "Olga",
     "name": "Bang Bang 2.0",
     "family": "Citrus tea aromatic • provisional",
@@ -795,6 +805,7 @@ const FRAGRANCES = [
   },
   {
     "id": 11,
+    "image": "images/little-beach.webp",
     "brand": "Bombay Shaving Company",
     "name": "Little Beach",
     "family": "Citrus marine woods",
@@ -867,6 +878,7 @@ const FRAGRANCES = [
   },
   {
     "id": 12,
+    "image": "images/godfather.webp",
     "brand": "Beardo",
     "name": "Godfather",
     "family": "Aromatic citrus woody musk",
@@ -949,6 +961,7 @@ const FRAGRANCES = [
   },
   {
     "id": 13,
+    "image": "images/whisky-smoke.webp",
     "brand": "Beardo",
     "name": "Whisky Smoke",
     "family": "Boozy spicy leather woods",
@@ -1027,6 +1040,7 @@ const FRAGRANCES = [
   },
   {
     "id": 14,
+    "image": "images/maracuja-cognac.webp",
     "brand": "Engage / ITC",
     "name": "Brazilian Maracujá Cognac",
     "family": "Fruity boozy amber leather",
@@ -1109,6 +1123,7 @@ const FRAGRANCES = [
   },
   {
     "id": 15,
+    "image": "images/oud-on-the-rocks.webp",
     "brand": "Ajmal",
     "name": "Oud on the Rocks",
     "family": "Amber woody gourmand",
@@ -1192,6 +1207,7 @@ const FRAGRANCES = [
   },
   {
     "id": 16,
+    "image": "images/oud-nirvana.webp",
     "brand": "Ajmal",
     "name": "Oud Nirvana",
     "family": "Amber woody leather incense",
@@ -1273,6 +1289,7 @@ const FRAGRANCES = [
   },
   {
     "id": 17,
+    "image": "images/white-oud.webp",
     "brand": "Ajmal",
     "name": "White Oud",
     "family": "Floral woody musk",
@@ -1352,6 +1369,7 @@ const FRAGRANCES = [
   },
   {
     "id": 18,
+    "image": "images/daddy-casanova-vial.webp",
     "brand": "DADDY",
     "vial": {
       "position": 5.5
@@ -1422,6 +1440,7 @@ const FRAGRANCES = [
   },
   {
     "id": 19,
+    "image": "images/daddy-player-vial.webp",
     "brand": "DADDY",
     "vial": {
       "position": 28.2
@@ -1491,6 +1510,7 @@ const FRAGRANCES = [
   },
   {
     "id": 20,
+    "image": "images/daddy-red-flag-vial.webp",
     "brand": "DADDY",
     "vial": {
       "position": 50.9
@@ -1560,6 +1580,7 @@ const FRAGRANCES = [
   },
   {
     "id": 21,
+    "image": "images/daddy-original-vial.webp",
     "brand": "DADDY",
     "vial": {
       "position": 73.6
@@ -1628,6 +1649,7 @@ const FRAGRANCES = [
   },
   {
     "id": 22,
+    "image": "images/daddy-player-reborn-vial.webp",
     "brand": "DADDY",
     "vial": {
       "position": 96.3
@@ -1692,6 +1714,7 @@ const FRAGRANCES = [
   },
   {
     "id": 23,
+    "image": "images/fikn-fame.jpg",
     "name": "Fame",
     "family": "Warm spicy woody amber",
     "group": "spicy",
@@ -1779,6 +1802,7 @@ const FRAGRANCES = [
   },
   {
     "id": 24,
+    "image": "images/fikn-thrill.jpg",
     "name": "Thrill",
     "family": "Fruity aromatic leather woods",
     "group": "woody",
@@ -1861,6 +1885,7 @@ const FRAGRANCES = [
   },
   {
     "id": 25,
+    "image": "images/fikn-escape.jpg",
     "name": "Escape",
     "family": "Fresh green aquatic woods",
     "group": "fresh",
@@ -2110,8 +2135,47 @@ function matchedItems() {
   );
 }
 
-const cards = new Map([...ui.results.querySelectorAll('.card')].map(card => [Number(card.dataset.id), card]));
-const groups = new Map([...ui.results.querySelectorAll('[data-family-grid]')].map(grid => [grid.dataset.familyGrid, grid]));
+function noteButton(note) {
+  // "Lavender impression" searches for "Lavender".
+  const term = note.replace(/ impression$/, '');
+  return el('li', {}, [
+    el('button', {type: 'button', 'data-note': term, 'aria-label': 'Find other fragrances with ' + term}, [note]),
+  ]);
+}
+
+function buildCard(item) {
+  const name = item.accessibleName;
+  return el('article', {class: 'card', 'data-id': item.id, 'data-group': item.group}, [
+    el('button', {type: 'button', class: 'product-view', 'data-detail': item.id, 'aria-label': 'Open ' + name + ' from its photo'}, [
+      el('img', {class: 'product-image', 'data-reveal-photo': item.id, src: item.image, alt: item.brand + ' ' + name + ' product photo',
+        width: 520, height: 520, loading: 'lazy', decoding: 'async'}),
+    ]),
+    el('button', {type: 'button', class: 'favorite', 'data-favorite': item.id, 'aria-pressed': false, 'aria-label': 'Save ' + name}, [
+      el('span', {class: 'heart-outline', 'aria-hidden': 'true'}, ['♡']),
+      el('span', {class: 'heart-filled', 'aria-hidden': 'true'}, ['♥']),
+    ]),
+    el('div', {class: 'card-body'}, [
+      el('p', {class: 'card-brand'}, [item.vial ? item.brand + ' · 5 ml vial' : item.brand]),
+      el('h3', {}, [item.name]),
+      el('p', {class: 'card-family'}, [item.family]),
+      el('p', {class: 'sr-only'}, [item.scent]),
+      el('ul', {class: 'note-list', 'aria-label': 'Key notes'}, item.highlights.map(noteButton)),
+      el('div', {class: 'card-footer'}, [
+        el('span', {}, [item.timing]),
+        el('button', {type: 'button', 'data-detail': item.id, 'aria-label': 'View profile for ' + name}, ['View profile']),
+      ]),
+    ]),
+  ]);
+}
+
+const cards = new Map(collection.map(item => [item.id, buildCard(item)]));
+const groups = new Map(families.map(([id]) => [id, el('div', {class: 'card-grid', 'data-family-grid': id})]));
+ui.results.prepend(...families.map(([id, label]) => el('section', {class: 'group', 'data-group': id, 'aria-labelledby': 'family-' + id}, [
+  el('div', {class: 'group-header'}, [el('span', {class: 'family-dot', 'aria-hidden': 'true'}), el('h3', {id: 'family-' + id}, [label])]),
+  groups.get(id),
+])));
+for (const item of collection) groups.get(item.group).append(cards.get(item.id));
+document.getElementById('total-count').textContent = collection.length + ' fragrances';
 const sortedCards = document.getElementById('sorted-cards');
 const emptyResults = document.getElementById('empty-results');
 let renderedSort = 'family';
