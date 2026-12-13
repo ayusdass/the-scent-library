@@ -2177,6 +2177,9 @@ ui.results.prepend(...families.map(([id, label]) => el('section', {class: 'group
 for (const item of collection) groups.get(item.group).append(cards.get(item.id));
 document.getElementById('total-count').textContent = collection.length + ' fragrances';
 const sortedCards = document.getElementById('sorted-cards');
+const clearFilters = document.getElementById('clear-filters');
+const shareButton = document.getElementById('share-profile');
+let openItemId = null;
 const emptyResults = document.getElementById('empty-results');
 let renderedSort = 'family';
 
@@ -2219,6 +2222,7 @@ function render() {
   emptyResults.hidden = matches.length > 0;
   const count = matches.length;
   ui['result-count'].textContent = count + (count === 1 ? ' entry' : ' entries') + (state.savedOnly ? ' saved' : '');
+  clearFilters.hidden = !(state.family || state.savedOnly || ui.search.value.trim() || ui.occasion.value || ui.season.value || ui.time.value);
   const emptySaved = state.savedOnly && state.saved.size === 0;
   emptyResults.querySelector('h3').textContent = emptySaved ? 'Your saved list is empty' : 'No matching fragrances';
   emptyResults.querySelector('p').textContent = emptySaved
@@ -2285,8 +2289,12 @@ function showDetails(item, byPointer) {
     ]),
   );
   ui.details.dataset.group = item.group;
+  openItemId = item.id;
+  shareButton.textContent = 'Share';
+  history.replaceState(null, '', '#perfume-' + item.id);
   ui.details.toggleAttribute('data-motion', byPointer);
-  ui.details.showModal();
+  if (ui.details.open) ui.details.scrollTop = 0;
+  else ui.details.showModal();
 }
 
 function writeFavorite(button) {
@@ -2301,6 +2309,33 @@ function writeFavorite(button) {
   }
   render();
   if (state.savedOnly) ui['saved-toggle'].focus();
+}
+
+// Profiles in the order the visitor currently sees them; the whole collection if the open one is filtered out.
+function displayOrder() {
+  const sort = ui.sort.value;
+  const familyIndex = id => families.findIndex(([family]) => family === id);
+  const order = matchedItems().sort((a, b) => sort === 'family'
+    ? familyIndex(a.group) - familyIndex(b.group)
+    : (sort === 'az' ? 1 : -1) * a.name.localeCompare(b.name));
+  return order.some(item => item.id === openItemId) ? order : collection;
+}
+
+function stepDetails(step) {
+  const order = displayOrder();
+  const index = order.findIndex(item => item.id === openItemId);
+  showDetails(order[(index + step + order.length) % order.length], false);
+}
+
+function pickForNow() {
+  const month = new Date().getMonth();
+  const hour = new Date().getHours();
+  const season = month >= 10 || month <= 1 ? 'cool' : month <= 5 ? 'hot' : 'mild';
+  const time = hour >= 6 && hour < 17 ? 'day' : 'evening';
+  const forTime = collection.filter(item => item.times.includes(time));
+  const forBoth = forTime.filter(item => item.seasons.includes(season));
+  const pool = forBoth.length ? forBoth : forTime.length ? forTime : collection;
+  showDetails(pool[Math.floor(Math.random() * pool.length)], true);
 }
 
 function reset() {
@@ -2362,7 +2397,46 @@ document.getElementById('wear').addEventListener('click', event => {
   ui.search.focus({preventScroll: true});
   revealCollection();
 });
+clearFilters.addEventListener('click', () => {
+  reset();
+  render();
+  ui.search.focus({preventScroll: true});
+});
+document.getElementById('pick-now').addEventListener('click', pickForNow);
+ui.details.addEventListener('close', () => {
+  openItemId = null;
+  history.replaceState(null, '', location.pathname + location.search);
+});
+ui.details.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') stepDetails(event.key === 'ArrowLeft' ? -1 : 1);
+});
+shareButton.addEventListener('click', async () => {
+  const item = collection.find(fragrance => fragrance.id === openItemId);
+  const url = location.origin + location.pathname + '#perfume-' + item.id;
+  if (navigator.share) {
+    try { await navigator.share({title: item.brand + ' ' + item.name + ' · The Scent Library', url}); } catch {}
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    shareButton.textContent = 'Link copied';
+  } catch {
+    shareButton.textContent = 'Copy failed';
+  }
+});
+// Glass sheen that follows the pointer across a card.
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  ui.results.addEventListener('pointermove', event => {
+    const card = event.target.closest('.card');
+    if (!card) return;
+    const box = card.getBoundingClientRect();
+    card.style.setProperty('--mx', event.clientX - box.left + 'px');
+    card.style.setProperty('--my', event.clientY - box.top + 'px');
+  });
+}
 ui.details.addEventListener('click', event => {
+  const step = event.target.closest('[data-step]');
+  if (step) stepDetails(Number(step.dataset.step));
   if (event.target === ui.details) ui.details.close();
 });
 
@@ -2396,3 +2470,10 @@ if (photoObserver) {
 }
 
 if (window.location.hash === '#trial') window.location.replace('#collection');
+function openLinkedProfile() {
+  const linked = /^#perfume-(\d+)$/.exec(window.location.hash);
+  const item = linked && collection.find(fragrance => fragrance.id === Number(linked[1]));
+  if (item) showDetails(item, false);
+}
+openLinkedProfile();
+window.addEventListener('hashchange', openLinkedProfile);

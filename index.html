@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173730">
+  <meta name="theme-color" content="#0b1814">
+  <meta name="color-scheme" content="dark">
   <meta name="description" content="The Scent Library by Ayus is my collection of 25 perfume bottles and samples, with scent notes, inspirations, and wear tips.">
   <link rel="canonical" href="https://ayusdass.github.io/the-scent-library/">
   <meta property="og:title" content="The Scent Library by Ayus">
@@ -28,7 +29,7 @@
   <a class="skip-link" href="#collection">Skip to the collection</a>
   <header class="site-header" id="top">
     <div class="site-bar wrap">
-      <a class="brand" href="#top"><img class="brand-mark" src="images/collection-logo.png" width="36" height="36" alt=""> The Scent Library by Ayus</a>
+      <a class="brand" href="#top"><img class="brand-mark" src="images/collection-logo.png" width="36" height="36" alt=""> <span>The Scent Library<span class="brand-by"> by Ayus</span></span></a>
       <nav aria-label="Main navigation">
         <a href="#collection">Perfumes</a>
         <a href="#wear">When to wear</a>
@@ -47,7 +48,10 @@
         <p class="eyebrow" id="total-count">25 fragrances</p>
         <h1>The Scent Library <span>by Ayus</span></h1>
         <p class="hero-copy">My bottles and samples, organized by scent family, notes, and when I’d wear them.</p>
-        <a class="hero-cta" href="#collection">Explore the collection</a>
+        <div class="hero-actions">
+          <a class="hero-cta" href="#collection">Explore the collection</a>
+          <button class="hero-pick" id="pick-now" type="button"><span aria-hidden="true">✦</span> Pick one for right now</button>
+        </div>
       </div>
       <button class="mist-toggle" id="mist-toggle" type="button" hidden>Pause mist</button>
     </section>
@@ -58,15 +62,19 @@
           <h2 id="library-title">Browse perfumes</h2>
           <p>Find a scent by family or search for a note you love.</p>
         </div>
+      </div>
+      <div class="toolbar">
         <label class="search">
           <span class="magnifier" aria-hidden="true"></span>
           <span class="sr-only">Search perfume, brand, or note</span>
           <input id="search" type="search" placeholder="Search perfume, brand, or note" autocomplete="off">
         </label>
-      </div>
       <div id="families" class="families" aria-label="Filter by scent family"></div>
       <div class="filter-bar">
-        <p id="result-count" aria-live="polite">25 entries</p>
+        <div class="result-line">
+          <p id="result-count" aria-live="polite">25 entries</p>
+          <button type="button" class="clear-filters" id="clear-filters" hidden>Clear filters</button>
+        </div>
         <div class="selects">
           <label><span class="sr-only">Occasion</span><select id="occasion">
             <option value="">Any occasion</option>
@@ -94,6 +102,7 @@
             <option value="za">Name Z–A</option>
           </select></label>
         </div>
+      </div>
       </div>
       <div id="results">
         <div id="sorted-cards" class="card-grid group" hidden></div>
@@ -130,7 +139,14 @@
   </footer>
   <dialog id="details" aria-labelledby="detail-title">
     <div class="detail-shell">
-      <form method="dialog" class="close-row"><button type="submit" aria-label="Close fragrance profile">×</button></form>
+      <div class="detail-bar">
+        <div class="detail-nav">
+          <button type="button" data-step="-1" aria-label="Previous fragrance">‹</button>
+          <button type="button" data-step="1" aria-label="Next fragrance">›</button>
+        </div>
+        <button type="button" class="share-button" id="share-profile">Share</button>
+        <form method="dialog" class="close-row"><button type="submit" aria-label="Close fragrance profile">×</button></form>
+      </div>
       <div id="detail-content"></div>
     </div>
   </dialog>
